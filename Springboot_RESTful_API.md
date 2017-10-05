@@ -1,4 +1,4 @@
-<h1>Springboot_RESTful_API 設計資料</h1>
+<h1>設計資料</h1>
 <h2>Parameters</h2>
 <table>
   <tr>
