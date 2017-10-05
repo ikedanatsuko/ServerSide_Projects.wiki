@@ -1,4 +1,4 @@
-# SpringBoot_Totalization_Batch 設計資料
+設計資料
 
 ## Process
 
