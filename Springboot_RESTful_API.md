@@ -16,9 +16,9 @@
     <td>価格</td>
   </tr>
   <tr>
-    <td>byte[]</td>
+    <td>text</td>
     <td>image</td>
-    <td>商品画像</td>
+    <td>商品画像（Base64エンコード）</td>
   </tr>
 </table>
 
@@ -106,7 +106,7 @@
       "title": "トートバッグ",<br>
       "note": "大きめサイズ",<br>
       "price": 1000,<br>
-      "image": null}</td>
+      "image": http://ikeda-image.s3.amazonaws.com/3 }</td>
   </tr>
 </table>
 
@@ -129,12 +129,12 @@
       "title": "Tシャツ",<br>
       "note": "サイズS、古着",<br>
       "price": 1000,<br>
-      "image": },<br>
+      "image": null },<br>
       {"id": 3,<br>
       "title": "トートバッグ",<br>
       "note": "大きめサイズ",<br>
       "price": 1000,<br>
-      "image": null}}</td>
+      "image": http://ikeda-image.s3.amazonaws.com/3 }</td>
   </tr>
 </table>
 
@@ -190,7 +190,7 @@
       "title": "ウエストポーチ",<br>
       "note": null,<br>
       "price": 1500,<br>
-      "image": null}</td>
+      "image": http://ikeda-image.s3.amazonaws.com/5 }</td>
   </tr>
 </table>
 
