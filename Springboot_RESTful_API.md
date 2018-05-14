@@ -18,7 +18,10 @@
   <tr>
     <td>text</td>
     <td>image</td>
-    <td>商品画像（Base64エンコード）</td>
+    <td>
+      request: 商品画像データ（Base64エンコード文字列）<br>
+      response: 商品画像URL
+    </td>
   </tr>
 </table>
 
@@ -106,7 +109,7 @@
       "title": "トートバッグ",<br>
       "note": "大きめサイズ",<br>
       "price": 1000,<br>
-      "image": http://ikeda-image.s3.amazonaws.com/3 }</td>
+      "image": http://example.net/image/3 }</td>
   </tr>
 </table>
 
@@ -134,7 +137,7 @@
       "title": "トートバッグ",<br>
       "note": "大きめサイズ",<br>
       "price": 1000,<br>
-      "image": http://ikeda-image.s3.amazonaws.com/3 }</td>
+      "image": http://example.net/image/3 }</td>
   </tr>
 </table>
 
@@ -152,7 +155,7 @@
     <td>Response header</td>
     <td>
       Status: 201 Created<br>
-      Location: http://localhost:8080/api/items/5
+      Location: http://localhost/api/items/5
     </td>
   </tr>
   <tr>
@@ -190,7 +193,7 @@
       "title": "ウエストポーチ",<br>
       "note": null,<br>
       "price": 1500,<br>
-      "image": http://ikeda-image.s3.amazonaws.com/5 }</td>
+      "image": http://example.net/image/5 }</td>
   </tr>
 </table>
 
